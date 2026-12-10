@@ -13,7 +13,7 @@ export const Footer = () => (
           </p>
         </div>
         <div className="footer-contact">
-          <a className="button-primary" href="mailto:tatsuya.yamamoto20@gmail.com">
+          <a className="button-primary" href="mailto:tatsuya.yamamoto20@outlook.com">
             <FaEnvelope /> Send an email
           </a>
         </div>
