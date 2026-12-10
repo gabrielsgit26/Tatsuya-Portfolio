@@ -16,10 +16,10 @@ export const Navbar = () => {
   return (
     <header className="site-header">
       <div className="container nav-inner">
-        <a className="brand" href="#home" onClick={closeMenu} aria-label="Gabriel Rios, home">
-          <span className="brand-mark">GR</span>
+        <a className="brand" href="#home" onClick={closeMenu} aria-label="Tatsuya Yamamoto, home">
+          <span className="brand-mark">TY</span>
           <span className="brand-copy">
-            <span className="brand-name">Gabriel Rios</span>
+            <span className="brand-name">Tatsuya Yamamoto</span>
             <span className="brand-role">Full-stack developer</span>
           </span>
         </a>

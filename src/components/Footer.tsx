@@ -22,7 +22,7 @@ export const Footer = () => (
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© {new Date().getFullYear()} Gabriel Rios</span>
+        <span>© {new Date().getFullYear()} Tatsuya Yamamoto</span>
         <span>Full-stack development · Web · SaaS · Games</span>
         <a href="#home">Back to top ↑</a>
       </div>
