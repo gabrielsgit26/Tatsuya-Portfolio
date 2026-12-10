@@ -982,3 +982,202 @@ img {
     animation-duration: 0.01ms !important;
   }
 }
+
+
+/* Japanese editorial art direction — restrained, tactile, and typography-led. */
+:root {
+  --ink: #20252a;
+  --muted: #697078;
+  --line: #e4e0d8;
+  --paper: #f7f5f0;
+  --white: #fffefa;
+  --accent: #b74332;
+  --accent-dark: #923527;
+  --soft-accent: #f3e8e2;
+  --green: #53675c;
+  --shadow: 0 22px 58px rgba(32, 37, 42, 0.075);
+}
+
+body { background: var(--paper); }
+::selection { background: #d9b8ad; color: var(--ink); }
+.container { width: min(1200px, calc(100% - 64px)); }
+.section { padding: 124px 0; }
+.section-kicker {
+  color: var(--accent);
+  letter-spacing: .19em;
+  font-size: 10px;
+}
+.section-heading {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 650;
+  letter-spacing: -.052em;
+}
+.site-header {
+  border-bottom-color: rgba(32, 37, 42, .11);
+  background: rgba(247, 245, 240, .94);
+}
+.nav-inner { min-height: 82px; }
+.brand-mark {
+  border-radius: 2px;
+  background: var(--ink);
+  position: relative;
+}
+.brand-mark::after {
+  content: '';
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  right: -3px;
+  top: -3px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.brand-name { font-size: 14px; letter-spacing: -.025em; }
+.nav-links { gap: 34px; }
+.nav-link {
+  font-size: 12px;
+  letter-spacing: .015em;
+}
+.nav-cta, .button-primary {
+  border-radius: 2px;
+  background: var(--accent);
+  border-color: var(--accent);
+  letter-spacing: .01em;
+}
+.button-secondary {
+  border-radius: 2px;
+  background: transparent;
+}
+.hero {
+  position: relative;
+  padding: 106px 0 88px;
+  background:
+    linear-gradient(rgba(32,37,42,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(32,37,42,.025) 1px, transparent 1px),
+    var(--paper);
+  background-size: 56px 56px;
+}
+.hero::before {
+  content: '東京 · DIGITAL CRAFT';
+  position: absolute;
+  top: 48px;
+  right: max(32px, calc((100vw - 1200px) / 2));
+  color: #9b9b91;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .22em;
+  writing-mode: vertical-rl;
+}
+.hero-grid { gap: 66px; }
+.hero-eyebrow {
+  gap: 12px;
+  margin-bottom: 28px;
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: .18em;
+}
+.hero-eyebrow::before { width: 30px; background: var(--accent); }
+.hero-title {
+  max-width: 620px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(48px, 5.6vw, 76px);
+  font-weight: 650;
+  letter-spacing: -.075em;
+  line-height: .99;
+}
+.hero-title em {
+  display: inline-block;
+  color: var(--accent);
+  font-weight: 600;
+}
+.hero-description {
+  max-width: 500px;
+  margin-top: 28px;
+  font-size: 15px;
+  line-height: 2;
+}
+.hero-actions { margin-top: 34px; gap: 10px; }
+.hero-meta {
+  margin-top: 27px;
+  font-size: 11px;
+  letter-spacing: .015em;
+}
+.hero-visual {
+  position: relative;
+  border: 1px solid #dcd6cc;
+  border-radius: 3px;
+  background: #eeece5;
+  box-shadow: 14px 14px 0 rgba(183, 67, 50, .075), 0 26px 55px rgba(32,37,42,.09);
+}
+.hero-visual::before {
+  content: '作品 / SELECTED WORK';
+  position: absolute;
+  z-index: 1;
+  top: 15px;
+  left: 15px;
+  padding: 7px 9px;
+  background: rgba(247,245,240,.92);
+  color: var(--ink);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.hero-visual img { aspect-ratio: 1200 / 820; }
+.hero-visual-caption {
+  padding: 15px 18px;
+  border-top-color: #ded8ce;
+  background: #fdfcf8;
+  font-size: 10px;
+  letter-spacing: .02em;
+}
+.stats-row { border-top-color: #d9d4ca; }
+.stat-value { font-size: 20px; font-weight: 700; }
+.about-note, .skill-group, .project-card {
+  border-radius: 3px;
+  border-color: #e4e0d8;
+  background: var(--white);
+}
+.about-note { padding: 24px; }
+.about-note-number, .process-number { color: var(--accent); }
+.skill-group { padding: 25px; }
+.skill-item {
+  border-radius: 2px;
+  background: #f8f7f2;
+  border-color: #e9e5dc;
+}
+.project-card { border-radius: 3px; }
+.project-card:hover { border-color: #cfc7ba; }
+.project-image-wrap { background: #eeece5; }
+.project-card-body { padding: 22px; }
+.project-tag {
+  border-radius: 2px;
+  background: #f1efe9;
+}
+.filter-button { border-radius: 2px; }
+.filter-button.is-active {
+  border-color: var(--ink);
+  background: var(--ink);
+}
+.process-item { border-top-color: #cfc9bf; }
+.site-footer { background: #20252a; }
+.footer-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 650;
+}
+.footer-contact .button-primary { background: var(--accent); }
+.footer-contact .button-secondary { border-radius: 2px; }
+
+@media (max-width: 1020px) {
+  .hero::before { right: 22px; top: 24px; }
+}
+@media (max-width: 700px) {
+  .container { width: min(100% - 36px, 560px); }
+  .section { padding: 82px 0; }
+  .hero { padding: 68px 0 58px; background-size: 38px 38px; }
+  .hero::before { display: none; }
+  .hero-grid { gap: 36px; }
+  .hero-title { font-size: clamp(43px, 12vw, 60px); }
+  .hero-visual { box-shadow: 7px 7px 0 rgba(183,67,50,.075), 0 18px 35px rgba(32,37,42,.08); }
+  .nav-inner { min-height: 68px; }
+  .mobile-menu-button { border-radius: 2px; }
+}
