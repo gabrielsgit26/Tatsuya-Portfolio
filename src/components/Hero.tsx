@@ -18,7 +18,7 @@ export const Hero = () => (
           <a className="button-primary" href="#projects">
             Explore my work <FaArrowRight size={13} />
           </a>
-          <a className="button-secondary" href="mailto:tatsuya.yamamoto20@gmail.com">
+          <a className="button-secondary" href="mailto:tatsuya.yamamoto20@outlook.com">
             Get in touch <FaArrowUpRightFromSquare size={11} />
           </a>
         </div>
