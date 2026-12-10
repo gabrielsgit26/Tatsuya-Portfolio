@@ -30,7 +30,7 @@ export const Navbar = () => {
           ))}
         </nav>
 
-        <a className="nav-cta nav-desktop-cta" href="mailto:apextechnicalconsulting@gmail.com">
+        <a className="nav-cta nav-desktop-cta" href="mailto:tatsuya.yamamoto20@gmail.com">
           Get in touch <FaArrowUpRightFromSquare size={11} />
         </a>
 
@@ -50,7 +50,7 @@ export const Navbar = () => {
           {links.map((link) => (
             <a href={link.href} key={link.href} onClick={closeMenu}>{link.label}</a>
           ))}
-          <a className="nav-cta" href="mailto:apextechnicalconsulting@gmail.com" onClick={closeMenu}>
+          <a className="nav-cta" href="mailto:tatsuya.yamamoto20@gmail.com" onClick={closeMenu}>
             Get in touch <FaArrowUpRightFromSquare size={11} />
           </a>
         </nav>
