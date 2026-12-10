@@ -1,4 +1,4 @@
-import { FaArrowUpRightFromSquare, FaGithub, FaEnvelope } from 'react-icons/fa6'
+import { FaEnvelope } from 'react-icons/fa6'
 
 export const Footer = () => (
   <footer className="site-footer" id="contact">
@@ -15,9 +15,6 @@ export const Footer = () => (
         <div className="footer-contact">
           <a className="button-primary" href="mailto:tatsuya.yamamoto20@gmail.com">
             <FaEnvelope /> Send an email
-          </a>
-          <a className="button-secondary" href="https://github.com/gabrielsgit26" target="_blank" rel="noreferrer">
-            <FaGithub /> GitHub <FaArrowUpRightFromSquare size={11} />
           </a>
         </div>
       </div>
